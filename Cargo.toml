@@ -1,0 +1,15 @@
+[package]
+name = "comparerr"
+version = "0.1.0"
+edition = "2021"
+description = "A friendlier git diff for your terminal: file navigation, side-by-side or inline views, word-level highlights."
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+ratatui = "0.29"
+similar = "2"
+unicode-width = "0.2"
+
+[profile.release]
+lto = true
